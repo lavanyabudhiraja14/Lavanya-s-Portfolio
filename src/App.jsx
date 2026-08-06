@@ -1,5 +1,5 @@
-import Home from "./pages/Home";
+import home from "./pages/home";
 
 export default function App() {
-  return <Home />;
+  return <home />;
 }
