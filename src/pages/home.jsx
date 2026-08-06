@@ -1,4 +1,4 @@
-import "./Home.css";
+import "./home.css";
 
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
