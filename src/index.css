@@ -1,0 +1,29 @@
+@import "@fontsource/dm-sans";
+@import "@fontsource/instrument-serif";
+@import "@fontsource/jetbrains-mono";
+@import "tailwindcss";
+
+:root{
+  --bg:#FFE5D9;
+  --card:#FFF8F5;
+  --primary:#FFCAD4;
+  --accent:#F4ACB7;
+  --text:#40393D;
+  --border:#4A4448;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:"DM Sans",sans-serif;
+}

@@ -1,0 +1,15 @@
+.home{
+
+    min-height:100vh;
+    
+    background:#FFE5D9;
+    
+    padding-bottom:80px;
+    
+    background-image:
+    
+    radial-gradient(circle at left top,#ffd7df 0%,transparent 35%),
+    
+    radial-gradient(circle at right bottom,#d8e2dc 0%,transparent 40%);
+    
+    }

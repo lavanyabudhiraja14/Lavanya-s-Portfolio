@@ -1,0 +1,360 @@
+.catch-section{
+    width:100%;
+    padding:120px 0;
+    text-align:center;
+}
+
+.catch-section h2{
+    font-family:"Instrument Serif",serif;
+    font-size:60px;
+    font-weight:400;
+    color:white;
+    margin-bottom:12px;
+    text-shadow:0 0 25px rgba(255,215,0,.6);
+}
+
+.catch-section p{
+    color:#eef2ff;
+    font-size:18px;
+}
+
+.score,
+.timer{
+
+    display:inline-block;
+
+    margin:18px 10px;
+
+    padding:12px 28px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(12px);
+
+    color:white;
+
+    font-size:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+.game{
+
+    position:relative;
+
+    width:1000px;
+
+    height:550px;
+
+    margin:40px auto;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    border:2px solid rgba(255,255,255,.12);
+
+    background:
+
+    linear-gradient(
+    180deg,
+    #274690 0%,
+    #4169E1 45%,
+    #79A8FF 100%);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.35);
+
+}
+
+/* ==================== */
+
+.moon{
+
+position:absolute;
+
+top:30px;
+
+left:35px;
+
+font-size:90px;
+
+animation:moonGlow 3s ease-in-out infinite alternate;
+
+z-index:5;
+
+}
+
+@keyframes moonGlow{
+
+from{
+
+transform:scale(.95);
+
+filter:drop-shadow(0 0 10px gold);
+
+}
+
+to{
+
+transform:scale(1.08);
+
+filter:
+drop-shadow(0 0 20px gold)
+drop-shadow(0 0 40px gold);
+
+}
+
+}
+
+/* ==================== */
+
+
+/* ==================== */
+
+.cloud{
+
+position:absolute;
+
+background:rgba(255,255,255,.18);
+
+border-radius:80px;
+
+filter:blur(5px);
+
+}
+
+.cloud1{
+
+width:220px;
+
+height:65px;
+
+top:120px;
+
+left:-250px;
+
+animation:cloudMove 30s linear infinite;
+
+}
+
+.cloud2{
+
+width:180px;
+
+height:55px;
+
+top:230px;
+
+left:-350px;
+
+animation:cloudMove 36s linear infinite;
+
+animation-delay:10s;
+
+}
+
+@keyframes cloudMove{
+
+to{
+
+transform:translateX(1500px);
+
+}
+
+}
+
+/* ==================== */
+
+.falling-star{
+
+position:absolute;
+
+font-size:38px;
+
+filter:
+drop-shadow(0 0 8px gold)
+drop-shadow(0 0 20px gold);
+
+animation:spin 4s linear infinite;
+
+user-select:none;
+
+}
+
+@keyframes spin{
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ==================== */
+
+.basket{
+
+position:absolute;
+
+bottom:10px;
+
+font-size:90px;
+
+width:110px;
+
+height:110px;
+
+transition:left .04s linear;
+
+user-select:none;
+
+}
+
+
+
+.hint{
+
+margin-top:18px;
+
+color:#eef2ff;
+
+font-size:17px;
+
+}
+
+/* ==================== */
+
+.winner{
+
+position:absolute;
+
+inset:0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(15,23,42,.65);
+
+backdrop-filter:blur(10px);
+
+z-index:100;
+
+}
+
+.winner h1{
+
+font-family:"Instrument Serif",serif;
+
+font-size:62px;
+
+color:#FFD84D;
+
+margin-bottom:20px;
+
+text-shadow:
+0 0 15px gold,
+0 0 30px gold;
+
+}
+
+.winner p{
+
+color:white;
+
+font-size:22px;
+
+margin:6px;
+
+}
+
+.winner-buttons{
+
+display:flex;
+
+gap:18px;
+
+margin-top:30px;
+
+}
+
+.winner button{
+
+padding:14px 30px;
+
+border:none;
+
+border-radius:999px;
+
+cursor:pointer;
+
+font-size:17px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.winner button:first-child{
+
+background:#FFD84D;
+
+color:#222;
+
+}
+
+.winner button:last-child{
+
+background:white;
+
+}
+
+.winner button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 12px 30px rgba(255,255,255,.25);
+
+}
+
+/* ==================== */
+
+@media(max-width:1100px){
+
+.game{
+
+width:95%;
+
+height:500px;
+
+}
+
+.catch-section h2{
+
+font-size:48px;
+
+}
+
+.moon{
+
+font-size:70px;
+
+}
+
+.basket{
+
+font-size:70px;
+
+}
+
+}

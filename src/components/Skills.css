@@ -1,0 +1,135 @@
+.skills-section{
+
+    width:92%;
+    
+    max-width:1550px;
+    
+    margin:120px auto;
+    
+    }
+    
+    .section-title{
+    
+    font-family:"Instrument Serif",serif;
+    
+    font-size:64px;
+    
+    font-weight:400;
+    
+    text-align:center;
+    
+    color:#443B40;
+    
+    }
+    
+    .section-subtitle{
+    
+    margin-top:12px;
+    
+    text-align:center;
+    
+    font-size:18px;
+    
+    color:#7A6C72;
+    
+    margin-bottom:60px;
+    
+    }
+    
+    .skills-grid{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:28px;
+    
+    }
+    
+    .skill-card{
+    
+    background:#FFF9F7;
+    
+    border-radius:28px;
+    
+    padding:30px;
+    
+    box-shadow:0 12px 30px rgba(0,0,0,.05);
+    
+    transition:.3s;
+    
+    }
+    
+    .skill-card:hover{
+    
+    transform:translateY(-6px);
+    
+    }
+    
+    .skill-card h3{
+    
+    font-size:26px;
+    
+    margin-bottom:28px;
+    
+    font-family:"Instrument Serif",serif;
+    
+    font-weight:400;
+    
+    color:#443B40;
+    
+    }
+    
+    .skill-list{
+    
+    display:flex;
+    
+    flex-direction:column;
+    
+    gap:14px;
+    
+    }
+    
+    .skill-pill{
+    
+    display:flex;
+    
+    align-items:center;
+    
+    gap:14px;
+    
+    padding:14px 18px;
+    
+    background:#FFEFF3;
+    
+    border-radius:16px;
+    
+    transition:.25s;
+    
+    font-size:16px;
+    
+    color:#54484E;
+    
+    }
+    
+    .skill-pill:hover{
+    
+    background:#FFDCE5;
+    
+    transform:translateX(4px);
+    
+    }
+    
+    .icon{
+    
+    font-size:24px;
+    
+    display:flex;
+    
+    align-items:center;
+    
+    justify-content:center;
+    
+    width:28px;
+    
+    }

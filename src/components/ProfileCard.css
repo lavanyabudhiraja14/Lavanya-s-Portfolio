@@ -1,0 +1,246 @@
+.profile-wrapper{
+
+    position:relative;
+    
+    width:360px;
+    
+    margin-top:90px;
+    
+    }
+    
+    .profile-card{
+    
+    background:#FFF9F7;
+    
+    border-radius:30px;
+    
+    padding:150px 35px 35px;
+    
+    box-shadow:
+    
+    0 20px 45px rgba(0,0,0,.06);
+    
+    display:flex;
+    
+    flex-direction:column;
+    
+    align-items:center;
+    
+    }
+    
+    .profile-image{
+    
+    position:absolute;
+    
+    top:-45px;
+    
+    left:50%;
+    
+    transform:translateX(-50%);
+    
+    width:180px;
+    
+    height:180px;
+    
+    border-radius:50%;
+    
+    object-fit:cover;
+    
+    border:8px solid #FFF9F7;
+    
+    box-shadow:
+    
+    0 15px 35px rgba(0,0,0,.08);
+    
+    z-index:2;
+    
+    }
+    
+    .tape{
+    
+    position:absolute;
+    
+    top:-68px;
+    
+    left:50%;
+    
+    transform:translateX(-50%) rotate(-8deg);
+    
+    width:90px;
+    
+    height:30px;
+    
+    background:
+    
+    rgba(255,255,255,.55);
+    
+    backdrop-filter:blur(6px);
+    
+    border-radius:8px;
+    
+    z-index:3;
+    
+    }
+    
+    .profile-card h2{
+    
+    font-family:"Instrument Serif",serif;
+    
+    font-size:42px;
+    
+    font-weight:400;
+    
+    text-align:center;
+    
+    color:#433B40;
+    
+    }
+    
+    .role{
+    
+    margin-top:18px;
+    
+    font-size:17px;
+    
+    color:#7D6971;
+    
+    }
+    
+    .role2{
+    
+    margin-top:5px;
+    
+    font-size:17px;
+    
+    color:#7D6971;
+    
+    }
+    
+    .socials{
+    
+    margin-top:35px;
+    
+    display:flex;
+    
+    gap:25px;
+    
+    }
+    
+    .socials a{
+    
+    text-decoration:none;
+    
+    color:#7C6870;
+    
+    transition:.3s;
+    
+    }
+    
+    .socials a:hover{
+    
+    color:black;
+    
+    }
+    
+    .resume-btn{
+    
+    margin-top:40px;
+    
+    width:100%;
+    
+    height:55px;
+    
+    background:#F4ACB7;
+    
+    border:none;
+    
+    border-radius:18px;
+    
+    font-size:16px;
+    
+    cursor:pointer;
+    
+    transition:.3s;
+    
+    }
+    
+    .resume-btn:hover{
+    
+    transform:translateY(-3px);
+    
+    box-shadow:
+    
+    0 12px 25px rgba(244,172,183,.35);
+    
+    }
+    .social-icons{
+
+        display:flex;
+        
+        gap:18px;
+        
+        margin:35px 0;
+        
+        }
+        
+        .social-icons a{
+        
+        width:46px;
+        
+        height:46px;
+        
+        border-radius:50%;
+        
+        background:#FFEFF3;
+        
+        display:flex;
+        
+        justify-content:center;
+        
+        align-items:center;
+        
+        font-size:19px;
+        
+        color:#5A5055;
+        
+        transition:.3s;
+        
+        text-decoration:none;
+        
+        }
+        
+        .social-icons a:hover{
+        
+        background:#F4ACB7;
+        
+        transform:translateY(-4px);
+        
+        }
+        
+        .project-btn-card{
+        
+        width:100%;
+        
+        height:55px;
+        
+        background:#FFEFF3;
+        
+        border:none;
+        
+        border-radius:18px;
+        
+        font-size:16px;
+        
+        cursor:pointer;
+        
+        margin-bottom:15px;
+        
+        transition:.3s;
+        
+        }
+        
+        .project-btn-card:hover{
+        
+        background:#FFD7DF;
+        
+        }

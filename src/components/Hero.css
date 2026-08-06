@@ -1,0 +1,17 @@
+.hero{
+
+    width:92%;
+    
+    max-width:1550px;
+    
+    margin:45px auto;
+    
+    display:grid;
+    
+    grid-template-columns:380px 1fr;
+    
+    gap:35px;
+    
+    align-items:start;
+    
+    }

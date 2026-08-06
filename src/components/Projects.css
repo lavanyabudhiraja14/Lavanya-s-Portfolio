@@ -1,0 +1,332 @@
+.projects-section{
+    width:92%;
+    max-width:1500px;
+    margin:140px auto;
+}
+
+.projects-title{
+    font-family:"Instrument Serif",serif;
+    font-size:64px;
+    font-weight:400;
+    text-align:center;
+    color:#433B40;
+    margin-bottom:12px;
+}
+
+.projects-subtitle{
+    text-align:center;
+    font-size:18px;
+    color:#7A6C72;
+    margin-bottom:70px;
+    font-family:"DM Sans",sans-serif;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+}
+
+.project-card{
+    background:#FFF9F7;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+    transition:.35s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 60px rgba(0,0,0,.10);
+}
+
+/* ---------------- Browser ---------------- */
+
+.browser{
+    background:white;
+}
+
+.browser-top{
+    height:45px;
+    display:flex;
+    align-items:center;
+    padding:0 18px;
+    border-bottom:1px solid #ececec;
+    background:#fafafa;
+}
+
+.browser-dots{
+    display:flex;
+    gap:8px;
+}
+
+.browser-dots span{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+}
+
+.red{
+    background:#ff5f57;
+}
+
+.yellow{
+    background:#ffbd2e;
+}
+
+.green{
+    background:#28c840;
+}
+
+.browser-url{
+    margin-left:18px;
+    font-family:"JetBrains Mono",monospace;
+    font-size:12px;
+    color:#888;
+}
+
+/* ---------------- Gallery ---------------- */
+
+.project-gallery{
+
+    position:relative;
+
+    height:420px;
+
+    background:#FFF5F8;
+
+    overflow:hidden;
+
+}
+
+/* main screenshot */
+
+.main-image{
+
+    position:absolute;
+
+    width:68%;
+
+    left:16%;
+
+    top:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    z-index:2;
+
+}
+
+/* two smaller screenshots */
+
+.small-image{
+
+    position:absolute;
+
+    width:42%;
+
+    border-radius:16px;
+
+    box-shadow:0 12px 28px rgba(0,0,0,.18);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.left{
+
+    left:8%;
+
+    bottom:35px;
+
+    transform:rotate(-6deg);
+
+    z-index:1;
+
+}
+
+.right{
+
+    right:8%;
+
+    bottom:35px;
+
+    transform:rotate(6deg);
+
+    z-index:1;
+
+}
+
+/* Hover Magic */
+
+.main-image:hover{
+
+    transform:scale(1.08);
+
+    z-index:5;
+
+}
+
+.left:hover{
+
+    transform:rotate(-3deg) scale(1.12);
+
+    z-index:5;
+
+}
+
+.right:hover{
+
+    transform:rotate(3deg) scale(1.12);
+
+    z-index:5;
+
+}
+
+/* ---------------- Content ---------------- */
+
+.project-content{
+
+    padding:35px;
+
+}
+
+.project-content h3{
+
+    font-family:"Instrument Serif",serif;
+
+    font-size:42px;
+
+    font-weight:400;
+
+    margin-bottom:20px;
+
+    color:#433B40;
+
+}
+
+.project-content p{
+
+    font-family:"DM Sans",sans-serif;
+
+    line-height:1.9;
+
+    color:#5A5055;
+
+    font-size:17px;
+
+}
+
+.feature-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:25px;
+
+}
+
+.feature-tags span{
+
+    background:#FFE8EE;
+
+    padding:10px 15px;
+
+    border-radius:999px;
+
+    font-size:14px;
+
+}
+
+.tech-tags{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:22px;
+
+}
+
+.tech-tags span{
+
+    background:#F5F5F5;
+
+    padding:9px 15px;
+
+    border-radius:999px;
+
+    font-size:14px;
+
+}
+
+.project-links{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:30px;
+
+}
+
+.project-links a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    background:#F4ACB7;
+
+    color:#433B40;
+
+    padding:14px 22px;
+
+    border-radius:16px;
+
+    transition:.3s;
+
+}
+
+.project-links a:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 24px rgba(244,172,183,.35);
+
+}
+
+/* ---------------- Mobile ---------------- */
+
+@media(max-width:1000px){
+
+.projects-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.project-gallery{
+
+height:360px;
+
+}
+
+}
