@@ -330,3 +330,342 @@ height:360px;
 }
 
 }
+
+/* =========================================
+   NEW PROJECT ARTWORK
+========================================= */
+
+.project-art {
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ResumeFit AI */
+
+.resume-art {
+    background: linear-gradient(135deg, #f2e4f1, #e8dff4, #f9e9ed);
+}
+
+.resume-window {
+    width: 65%;
+    min-height: 260px;
+    background: rgba(255,255,255,.92);
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 20px 45px rgba(87,58,91,.15);
+    transform: rotate(-3deg);
+}
+
+.resume-window-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 10px;
+    color: #725b7d;
+    font-weight: bold;
+}
+
+.resume-ai-badge {
+    background: #eee3f5;
+    padding: 7px 10px;
+    border-radius: 20px;
+    color: #8a649a;
+}
+
+.resume-profile {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 25px 0;
+}
+
+.resume-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #f2dce7;
+    color: #a45e82;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.resume-line {
+    height: 7px;
+    background: #eee8f1;
+    border-radius: 10px;
+    margin: 9px 0;
+}
+
+.resume-line.wide { width: 100%; }
+.resume-line.medium { width: 65%; }
+.resume-line.short { width: 55%; }
+
+.resume-score {
+    background: #f8f2fa;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.resume-score > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resume-score-label {
+    font-size: 11px;
+    color: #806d88;
+}
+
+.resume-score strong {
+    font-family: "Instrument Serif", serif;
+    font-size: 30px;
+    color: #9c6da7;
+}
+
+.resume-progress {
+    height: 7px;
+    background: #e8ddec;
+    border-radius: 20px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.resume-progress span {
+    display: block;
+    width: 86%;
+    height: 100%;
+    background: #b68bc1;
+    border-radius: 20px;
+}
+
+.resume-skills {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    font-size: 9px;
+    color: #8b6d91;
+}
+
+.art-sparkle {
+    position: absolute;
+    right: 14%;
+    top: 22%;
+    font-size: 42px;
+    color: #b68bc1;
+}
+
+/* Nihongo Seekho */
+
+.nihongo-art {
+    background: linear-gradient(135deg, #f8e4e3, #f7e9d9, #f1e4e9);
+    flex-direction: column;
+}
+
+.nihongo-caption {
+    font-family: "Instrument Serif", serif;
+    font-size: 25px;
+    color: #93646c;
+    letter-spacing: 2px;
+}
+
+.nihongo-main {
+    display: flex;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.nihongo-main span {
+    width: 78px;
+    height: 88px;
+    display: grid;
+    place-items: center;
+    background: rgba(255,255,255,.78);
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(145,91,96,.12);
+    font-family: serif;
+    font-size: 48px;
+    color: #bd7880;
+    transition: .3s;
+}
+
+.nihongo-main span:hover {
+    transform: translateY(-8px) rotate(-4deg);
+}
+
+.nihongo-bottom {
+    display: flex;
+    gap: 12px;
+}
+
+.nihongo-bottom span {
+    background: rgba(255,255,255,.7);
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 9px;
+    color: #9a7076;
+}
+
+.nihongo-flower {
+    position: absolute;
+    right: 12%;
+    top: 15%;
+    font-size: 48px;
+    color: #d39ba0;
+}
+
+/* =========================================
+   CERTIFICATIONS SECTION
+========================================= */
+
+.certifications-section {
+    width: 92%;
+    max-width: 1200px;
+    margin: 140px auto;
+    padding: 70px 35px;
+    background: #FFF9F7;
+    border-radius: 30px;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.certification-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #f2e5e7;
+    border-radius: 22px;
+    transition: .3s;
+}
+
+.certification-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.06);
+}
+
+.cert-icon {
+    min-width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    background: #FFE8EE;
+    color: #C77E91;
+    font-size: 25px;
+}
+
+.cert-details {
+    flex: 1;
+}
+
+.cert-issuer {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 11px;
+    color: #C77E91;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cert-details h3 {
+    font-family: "Instrument Serif", serif;
+    font-size: 27px;
+    font-weight: 400;
+    color: #433B40;
+    margin: 10px 0;
+}
+
+.cert-details p {
+    color: #94858B;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.cert-details a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #A65E75;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.cert-details a:hover {
+    text-decoration: underline;
+}
+
+.cert-pending {
+    color: #AD9AA1;
+    font-size: 11px;
+}
+
+.cert-number {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-family: "JetBrains Mono", monospace;
+    color: #D7C3CA;
+    font-size: 12px;
+}
+
+.cert-note {
+    text-align: center;
+    margin-top: 35px;
+    color: #A47A88;
+    font-family: "Instrument Serif", serif;
+    font-size: 21px;
+}
+
+/* Responsive */
+
+@media(max-width: 1000px) {
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-art {
+        height: 360px;
+    }
+}
+
+@media(max-width: 600px) {
+    .certifications-section {
+        padding: 45px 18px;
+        margin: 80px auto;
+    }
+
+    .certification-card {
+        padding: 22px 16px;
+    }
+
+    .project-art {
+        height: 320px;
+    }
+
+    .resume-window {
+        width: 80%;
+        padding: 18px;
+    }
+
+    .nihongo-main span {
+        width: 65px;
+        height: 75px;
+        font-size: 38px;
+    }
+}
